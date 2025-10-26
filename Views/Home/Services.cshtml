@@ -1,0 +1,88 @@
+﻿@{
+    ViewBag.Title = "Services";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section id="services" class="py-5" style="background-color: #000;">
+    <div class="container">
+        <div class="text-center mb-5 animate__animated animate__fadeInDown">
+            <h2 class="text-uppercase" style="color: #1de9b6; font-size: 3rem; letter-spacing: 2px;">
+                Our Services
+            </h2>
+            <p class="text-light fs-5">
+                At <span style="color:#1de9b6;">WebSpire</span>, we offer intelligent, scalable, and automated solutions to bring your digital vision to life.
+            </p>
+        </div>
+
+        <!-- Service Boxes -->
+        <div class="row g-4">
+            <!-- Web Development -->
+            <div class="col-lg-4 col-md-6 animate__animated animate__zoomIn">
+                <div class="neon-box p-4 h-100 text-center">
+                    <img src="@Url.Content("~/Content/images/images (7).jpg")"
+                         class="img-fluid mb-3 rounded" alt="Web Development" style="max-height: 180px;">
+                    <h4 style="color: #1de9b6;">Web Development</h4>
+                    <p class="text-light">
+                        We specialize in crafting modern, responsive, and high-performing websites tailored to your brand’s identity.
+                        Our development focuses on <strong>clean code, security, scalability</strong>, and a seamless user experience.
+                    </p>
+                    <h6 style="color: #1de9b6; margin-top: 15px;">🔧 Tools We Use:</h6>
+                    <p class="text-light mb-0">
+                        <strong>ASP.NET Core, MVC, SQL Server, HTML5, CSS3, Bootstrap</strong>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Web Scraping -->
+            <div class="col-lg-4 col-md-6 animate__animated animate__zoomIn animate__delay-1s">
+                <div class="neon-box p-4 h-100 text-center">
+                    <img src="@Url.Content("~/Content/images/webScraping.jpeg")"
+                         class="img-fluid mb-3 rounded" alt="Web Scraping" style="max-height: 180px;">
+                    <h4 style="color: #1de9b6;">Web Scraping</h4>
+                    <p class="text-light">
+                        Extract, analyze, and utilize data effortlessly. Our web scraping services help you collect structured data
+                        for market analysis, competitor tracking, and automation — turning data into actionable insights.
+                    </p>
+                    <h6 style="color: #1de9b6; margin-top: 15px;">🔧 Tools We Use:</h6>
+                    <p class="text-light mb-0">
+                        <strong>Python, Selenium, Playwright, BeautifulSoup, Pandas</strong>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Testing & Automation -->
+            <div class="col-lg-4 col-md-6 animate__animated animate__zoomIn animate__delay-2s">
+                <div class="neon-box p-4 h-100 text-center">
+                    <img src="@Url.Content("~/Content/images/testing.jpg")"
+                         class="img-fluid mb-3 rounded" alt="Testing and Automation" style="max-height: 180px;">
+                    <h4 style="color: #1de9b6;">Testing & Automation</h4>
+                    <p class="text-light">
+                        Deliver flawless performance with our QA and automation expertise. We ensure that every feature of your
+                        application is tested for <strong>performance, reliability, and scalability</strong> before deployment.
+                    </p>
+                    <h6 style="color: #1de9b6; margin-top: 15px;">🔧 Tools We Use:</h6>
+                    <p class="text-light mb-0">
+                        <strong>Katalon Studio, Postman, Jenkins, Selenium WebDriver</strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Any Questions Section -->
+<section id="questions" class="py-5" style="background-color: #000;">
+    <div class="container">
+        <div class="neon-box p-5 text-center animate__animated animate__fadeInUp">
+            <h2 style="color: #1de9b6; font-size: 2.5rem;">Any Questions?</h2>
+            <p class="text-light fs-5 mb-4">
+                Have something in mind or want to discuss your project idea? We’re just a message away!
+            </p>
+            <a href="@Url.Action("Contact", "Home")"
+               class="btn px-4 py-2"
+               style="border: 2px solid #1de9b6; color: #1de9b6; font-weight: bold; transition: all 0.3s;">
+                Contact Us
+            </a>
+        </div>
+    </div>
+</section>

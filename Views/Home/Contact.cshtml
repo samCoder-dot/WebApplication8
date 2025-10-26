@@ -1,0 +1,92 @@
+﻿@{
+    ViewBag.Title = "Contact | WebSpire";
+}
+
+<section style="background-color:#000; color:#fff; padding:80px 0; font-family:'Poppins', sans-serif;">
+    <div class="container text-center">
+        <div class="neon-box p-5"
+             style="background:#0a0a0a; border:2px solid #1de9b6; border-radius:15px; box-shadow:0 0 25px #1de9b6; max-width:800px; margin:auto;">
+
+            <h2 style="color:#1de9b6; font-size:2.5rem; font-weight:600; margin-bottom:30px;">
+                Contact WebSpire
+            </h2>
+            <p style="color:#ccc; font-size:1.1rem; margin-bottom:40px;">
+                Have a question or idea? Let’s connect and bring your vision to life.
+            </p>
+
+            <!-- ✅ Success Message (Hidden Initially) -->
+            <div id="success-message"
+                 style="display:none; background-color:#1de9b6; color:#000; padding:15px 25px; border-radius:10px;
+                        font-weight:600; margin-bottom:25px; box-shadow:0 0 15px #1de9b6;">
+                ✅ Your query has been received! We’ll get back to you soon.
+            </div>
+
+            <form id="contact-form" style="max-width:600px; margin:auto; text-align:left;">
+                <div style="margin-bottom:20px;">
+                    <label for="Name" style="display:block; color:#1de9b6; margin-bottom:8px;">Name</label>
+                    <input type="text" id="Name" name="Name"
+                           placeholder="Enter your name"
+                           style="width:100%; padding:12px; border:1px solid #1de9b6; border-radius:8px; background:#111; color:#fff; outline:none;">
+                </div>
+
+                <div style="margin-bottom:20px;">
+                    <label for="Subject" style="display:block; color:#1de9b6; margin-bottom:8px;">Subject</label>
+                    <input type="text" id="Subject" name="Subject"
+                           placeholder="Enter subject"
+                           style="width:100%; padding:12px; border:1px solid #1de9b6; border-radius:8px; background:#111; color:#fff; outline:none;">
+                </div>
+
+                <div style="margin-bottom:25px;">
+                    <label for="Queries" style="display:block; color:#1de9b6; margin-bottom:8px;">Your Message</label>
+                    <textarea id="Queries" name="Queries" rows="5"
+                              placeholder="Write your message here..."
+                              style="width:100%; padding:12px; border:1px solid #1de9b6; border-radius:8px; background:#111; color:#fff; outline:none; resize:none;"></textarea>
+                </div>
+
+                <div class="text-center">
+                    <button type="submit"
+                            id="contact-submit"
+                            style="padding:12px 40px; font-size:1.1rem; border:2px solid #1de9b6; color:#1de9b6;
+                                   background:transparent; border-radius:30px; cursor:pointer; transition:all 0.3s;">
+                        Submit
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<script>
+    // Glow Button Hover
+    const btn = document.getElementById('contact-submit');
+    btn.addEventListener('mouseenter', () => {
+        btn.style.backgroundColor = '#1de9b6';
+        btn.style.color = '#000';
+        btn.style.boxShadow = '0 0 20px #1de9b6';
+    });
+    btn.addEventListener('mouseleave', () => {
+        btn.style.backgroundColor = 'transparent';
+        btn.style.color = '#1de9b6';
+        btn.style.boxShadow = 'none';
+    });
+
+    // Success Message Logic
+    document.getElementById('contact-form').addEventListener('submit', function (e) {
+        e.preventDefault(); // prevent page reload
+        const name = document.getElementById('Name').value.trim();
+        const subject = document.getElementById('Subject').value.trim();
+        const message = document.getElementById('Queries').value.trim();
+
+        if (name && subject && message) {
+            document.getElementById('success-message').style.display = 'block';
+            this.reset();
+
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                document.getElementById('success-message').style.display = 'none';
+            }, 5000);
+        } else {
+            alert("Please fill out all fields before submitting.");
+        }
+    });
+</script>

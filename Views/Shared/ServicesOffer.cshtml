@@ -1,0 +1,95 @@
+﻿
+<style>
+    .arrow-btn .i:hover{
+        box-shadow:rgba(0,0,0,0.4) 20px 20px inset;
+        box-decoration-break:clone;
+        border-color:aqua;
+        text-decoration:underline;
+    }
+</style>
+
+<section id="services" class="py-5" style="background-color:#000;">
+    <div class="container">
+        <h2 class="text-center mb-5 text-uppercase" style="color:#1de9b6; font-size:3rem;">Our Services</h2>
+
+        <div class="row g-4">
+            <!-- Web Development -->
+            <div class="col-md-4">
+                <div class="neon-box p-4 text-center animate__animated animate__fadeInLeft animate__slow">
+                    <img src="@Url.Content("~/Content/images/images (7).jpg")"
+                         alt="Web Development"
+                         class="img-fluid mb-3 rounded shadow neon-glow"
+                         style="max-width:200px;max-height:300px; border:2px solid #1de9b6;">
+                    <h4 style="color:#1de9b6; font-size:1.8rem;" class="mb-3">Web Development</h4>
+                    <p class="text-light">
+                        We build <strong>scalable, enterprise, and user-centric</strong> websites
+                        using modern frameworks like <strong>ASP.NET</strong>. From front-end to back-end, your digital presence
+                        becomes your business’s strongest asset.
+                    </p>
+                    <a href="@Url.Action("Services","Home")" class="arrow-btn"
+                       style="display:inline-block; margin-top:10px; color:#1de9b6; text-decoration:none;
+                              border:1px solid #1de9b6; border-radius:50%; width:40px; height:40px;
+                              line-height:38px; text-align:center; transition:0.3s;">
+                        <i class="fas fa-arrow-right"></i>
+                        
+                    </a>
+                </div>
+            </div>
+
+            <!-- Web Scraping -->
+            <div class="col-md-4">
+                <div class="neon-box p-4 text-center animate__animated animate__fadeInUp animate__slow">
+                    <img src="@Url.Content("~/Content/images/webScraping.jpeg")"
+                         alt="Web Scraping"
+                         class="img-fluid mb-3 rounded shadow neon-glow"
+                         style="max-width:200px; border:2px solid #1de9b6;">
+                    <h4 style="color:#1de9b6; font-size:1.8rem;" class="mb-3">Web Scraping</h4>
+                    <p class="text-light">
+                        Extract data from dynamic websites using scraping tools like <strong>Selenium, Scrapy,Playwright and others</strong>.
+                        We offer strict website compliance scraping methods . Moreover, we can scrape cloud flare protection websites using <strong>modern Scraping Tools.</strong>
+                        No matter how large dataset is, we offer one to one solution for data scraping including <strong>pagination </strong>
+                    </p>
+
+                   
+                    <a href="@Url.Action("Services","Home")" class="arrow-btn"
+                       style="display:inline-block; margin-top:10px; color:#1de9b6; text-decoration:none;
+                              border:1px solid #1de9b6; border-radius:50%; width:40px; height:40px;
+                              line-height:38px; text-align:center; transition:0.3s;">
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Testing & Automation -->
+            <div class="col-md-4">
+                <div class="neon-box p-4 text-center animate__animated animate__fadeInRight animate__slow">
+                    <img src="@Url.Content("~/Content/images/testing.jpg")"
+                         alt="Testing and Automation"
+                         class="img-fluid mb-3 rounded shadow neon-glow"
+                         style="max-width:200px; border:2px solid #1de9b6;">
+                    <h4 style="color:#1de9b6; font-size:1.8rem;" class="mb-3">Testing & Automation</h4>
+                    <p class="text-light mb-5">
+                        Ensure your software runs flawlessly with <strong>end-to-end testing and automation</strong>.
+                        We detect issues before users do — delivering performance, reliability, and confidence.
+                    </p>
+                    <a href="@Url.Action("Services","Home")" class="arrow-btn"
+                       style="display:inline-block; margin-top:10px; color:#1de9b6; text-decoration:none;
+                              border:1px solid #1de9b6; border-radius:50%; width:40px; height:40px;
+                              line-height:38px; text-align:center; transition:0.3s;">
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FontAwesome for arrow -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Glow on Click Script -->
+    
+</section>
+
+
+
+
